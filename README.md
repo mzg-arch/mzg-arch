@@ -1,4 +1,3 @@
-About Me:
 👨‍💻 About Me<br><br>I’m a Computer Science student and full-stack developer who enjoys building useful web applications.<br>👯 I’m looking to collaborate on web development projects<br>🤝 I’m looking for help with open-source contributions<br>🌱 I’m currently learning Next.js and backend development<br>💬 Ask me about React, TypeScript, Node.js, and Supabase<br>⚡ Fun fact: I enjoy turning ideas into real applications
 
 
